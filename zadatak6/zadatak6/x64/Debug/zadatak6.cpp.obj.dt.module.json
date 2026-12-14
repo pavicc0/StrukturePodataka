@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "zadatak6\\x64\\Debug\\zadatak6.obj",
+            "outputs": [
+                "zadatak6\\x64\\Debug\\zadatak6.cpp.obj.dt.module.json",
+                "zadatak6\\x64\\Debug\\zadatak6.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
